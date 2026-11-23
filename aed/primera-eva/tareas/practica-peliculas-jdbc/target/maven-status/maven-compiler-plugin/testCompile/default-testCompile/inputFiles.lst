@@ -1,0 +1,5 @@
+/home/alumno/Escritorio/practica-peliculas-jdbc/src/test/java/ies/puesto/peliculas/controller/PeliculaJdbcControllerTest.java
+/home/alumno/Escritorio/practica-peliculas-jdbc/src/test/java/ies/puesto/peliculas/controller/mapper/PeliculaApiMapperTest.java
+/home/alumno/Escritorio/practica-peliculas-jdbc/src/test/java/ies/puesto/peliculas/repository/jdbc/PeliculaJdbcMappersTest.java
+/home/alumno/Escritorio/practica-peliculas-jdbc/src/test/java/ies/puesto/peliculas/repository/jdbc/PeliculaJdbcRepositoryTest.java
+/home/alumno/Escritorio/practica-peliculas-jdbc/src/test/java/ies/puesto/peliculas/service/mapper/PeliculaDominioMapperTest.java

@@ -1,0 +1,5 @@
+ies/puesto/peliculas/repository/jdbc/PeliculaJdbcMappersTest.class
+ies/puesto/peliculas/controller/mapper/PeliculaApiMapperTest.class
+ies/puesto/peliculas/repository/jdbc/PeliculaJdbcRepositoryTest.class
+ies/puesto/peliculas/controller/PeliculaJdbcControllerTest.class
+ies/puesto/peliculas/service/mapper/PeliculaDominioMapperTest.class
