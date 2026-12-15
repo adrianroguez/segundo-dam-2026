@@ -49,7 +49,12 @@ public class TallerEntity {
 
     public void actualizarDatos(String nombre, String categoria, int precioCentimos,
                                 int minParticipantes, int maxParticipantes, int duracionMinutos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        this.nombre = nombre;
+        this.categoria = categoria;
+        this.precioCentimos = precioCentimos;
+        this.minParticipantes = minParticipantes;
+        this.maxParticipantes = maxParticipantes;
+        this.duracionMinutos = duracionMinutos;
     }
 
     public Long getId() {

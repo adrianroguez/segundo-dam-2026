@@ -18,6 +18,6 @@ public final class TallerEntityMapper {
     }
 
     public static void actualizarEntidad(TallerEntity entidad, DatosTaller datos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        entidad.actualizarDatos(datos.nombreSolicitado(), datos.categoriaSolicitada(), datos.precioSolicitado(), datos.minParticipantesSolicitado(), datos.maxParticipantesSolicitado(), datos.duracionSolicitada());
     }
 }

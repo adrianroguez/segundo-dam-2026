@@ -4,6 +4,7 @@ import ies.puesto.talleres.entity.TallerEntity;
 import ies.puesto.talleres.mapper.TallerEntityMapper;
 import ies.puesto.talleres.model.DatosTaller;
 import ies.puesto.talleres.model.Taller;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -32,12 +33,14 @@ public class TallerJpaRepository implements ITallerRepository {
     }
 
     @Override
+    @Transactional
     public long crear(DatosTaller datos) {
         TallerEntity entity = entidades.save(TallerEntityMapper.toEntity(datos));
         return entity.getId();
     }
 
     @Override
+    @Transactional
     public Optional<Taller> actualizar(long id, DatosTaller datos) {
         if (entidades.existsById(id)) {
             TallerEntity entity = entidades.findById(id).get();
@@ -49,22 +52,30 @@ public class TallerJpaRepository implements ITallerRepository {
     }
 
     @Override
+    @Transactional
     public boolean eliminar(long id) {
         return entidades.eliminarPorId(id) > 0;
     }
 
     @Override
     public List<Taller> buscarPorNombre(String texto) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return entidades.buscarPorNombreLiteral(texto).stream()
+                .map(TallerEntityMapper::toDomain)
+                .toList();
     }
 
     @Override
     public List<Taller> buscarPorCategoriaYDuracion(String categoria, int maxMinutos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return entidades.buscarPorCategoriaYDuracion(categoria, maxMinutos).stream()
+                .map(TallerEntityMapper::toDomain)
+                .toList();
     }
 
     @Override
     public Optional<Taller> buscarMasBaratoParaGrupo(int participantes, int maxMinutos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return entidades.buscarCandidatosParaGrupo(participantes, maxMinutos, PageRequest.of(0, 1))
+                .stream()
+                .findFirst()
+                .map(TallerEntityMapper::toDomain);
     }
 }

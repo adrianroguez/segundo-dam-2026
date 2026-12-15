@@ -10,7 +10,7 @@ public final class TallerApiMapper {
     }
 
     public static DatosTaller toDomain(TallerRequest request) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return new DatosTaller(request.nombre(), request.categoria(), request.precioCentimos(), request.minParticipantes(), request.maxParticipantes(), request.duracionMinutos());
     }
 
     public static TallerResponse toApi(Taller taller) {

@@ -47,16 +47,16 @@ public class TallerService implements ITallerService {
 
     @Override
     public List<Taller> buscarPorNombre(String texto) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return repository.buscarPorNombre(texto);
     }
 
     @Override
     public List<Taller> buscarPorCategoriaYDuracion(String categoria, int maxMinutos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return repository.buscarPorCategoriaYDuracion(categoria, maxMinutos);
     }
 
     @Override
     public Optional<Taller> buscarMasBaratoParaGrupo(int participantes, int maxMinutos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return repository.buscarMasBaratoParaGrupo(participantes, maxMinutos);
     }
 }
