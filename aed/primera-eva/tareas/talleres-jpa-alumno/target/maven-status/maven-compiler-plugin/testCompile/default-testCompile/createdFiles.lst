@@ -1,0 +1,9 @@
+ies/puesto/talleres/controller/TallerJpaControllerTest.class
+ies/puesto/talleres/soporte/TalleresPrueba.class
+ies/puesto/talleres/mapper/TallerDominioMapperTest.class
+ies/puesto/talleres/TalleresApiTest.class
+ies/puesto/talleres/repository/TallerJpaRepositoryUnitTest.class
+ies/puesto/talleres/mapper/TallerEntityMapperTest.class
+ies/puesto/talleres/repository/TallerJpaRepositoryTest.class
+ies/puesto/talleres/service/TallerServiceTest.class
+ies/puesto/talleres/mapper/TallerApiMapperTest.class

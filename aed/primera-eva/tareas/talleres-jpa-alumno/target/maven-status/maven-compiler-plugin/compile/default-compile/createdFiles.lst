@@ -1,0 +1,15 @@
+ies/puesto/talleres/repository/TallerJpaRepository.class
+ies/puesto/talleres/controller/TallerJpaController.class
+ies/puesto/talleres/api/TallerRequest.class
+ies/puesto/talleres/api/TallerResponse.class
+ies/puesto/talleres/repository/TallerSpringDataRepository.class
+ies/puesto/talleres/service/ITallerService.class
+ies/puesto/talleres/TalleresApplication.class
+ies/puesto/talleres/mapper/TallerDominioMapper.class
+ies/puesto/talleres/mapper/TallerEntityMapper.class
+ies/puesto/talleres/service/TallerService.class
+ies/puesto/talleres/entity/TallerEntity.class
+ies/puesto/talleres/repository/ITallerRepository.class
+ies/puesto/talleres/model/Taller.class
+ies/puesto/talleres/mapper/TallerApiMapper.class
+ies/puesto/talleres/model/DatosTaller.class
