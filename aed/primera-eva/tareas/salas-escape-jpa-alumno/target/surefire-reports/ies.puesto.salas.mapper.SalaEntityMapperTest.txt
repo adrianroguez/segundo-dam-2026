@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: ies.puesto.salas.mapper.SalaEntityMapperTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in ies.puesto.salas.mapper.SalaEntityMapperTest
